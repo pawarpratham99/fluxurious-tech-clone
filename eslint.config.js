@@ -1,21 +1,10 @@
-import js from '@eslint/js'
-import globals from 'globals'
-import reactHooks from 'eslint-plugin-react-hooks'
-import reactRefresh from 'eslint-plugin-react-refresh'
-import { defineConfig, globalIgnores } from 'eslint/config'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{js,jsx}'],
-    extends: [
-      js.configs.recommended,
-      reactHooks.configs.flat.recommended,
-      reactRefresh.configs.vite,
-    ],
-    languageOptions: {
-      globals: globals.browser,
-      parserOptions: { ecmaFeatures: { jsx: true } },
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  theme: {
+    extend: {
+      colors: { bg: '#090D16', panel: '#0F1523', line: '#1E293B', ink: '#F8FAFC', muted: '#94A3B8', cyan: '#06B6D4', blue: '#3B82F6' },
+      fontFamily: { head: ['"Space Grotesk"', 'sans-serif'], sans: ['Inter', 'sans-serif'] },
     },
   },
-])
+  plugins: [],
+}
