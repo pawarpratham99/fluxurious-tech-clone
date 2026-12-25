@@ -17,7 +17,7 @@ export default function Projects() {
         <div className="overflow-hidden rounded-xl border border-line bg-bg">
   <div className="border-b border-line px-4 py-3 text-xs font-bold uppercase">{p.title}</div>
   {p.image ? (
-    <img src={p.image} alt={`${p.title} preview`} className="h-52 w-full object-cover object-top" />
+    <img src={p.image} alt={`${p.title} preview`} className="h-52 w-full object-contain" />
   ) : (
     <div className="grid h-52 place-items-center text-sm text-muted">Preview placeholder</div>
   )}
