@@ -3,7 +3,7 @@
 A custom restyle of the Home, About and Services pages of [fluxurioustech.com](https://www.fluxurioustech.com), rebuilt with React and Tailwind CSS with added motion and 3D.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-06B6D4?style=for-the-badge)](https://fluxurious-tech-clone.vercel.app)
-[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/prathampawar99/fluxurious-tech-clone)
+[![Repository](https://img.shields.io/badge/Repository-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/pawarpratham99/fluxurious-tech-clone)
 
 > Built for internship evaluation. The brand and original content belong to Fluxurious Tech.
 
@@ -85,7 +85,7 @@ fluxurious-tech/
 Requires Node.js 20.19+ or 22.12+.
 
 ```bash
-git clone https://github.com/prathampawar99/fluxurious-tech.git
+git clone https://github.com/pawarpratham99/fluxurious-tech.git
 cd fluxurious-tech
 npm install
 npm run dev
@@ -114,4 +114,4 @@ Use `npm run build` as the build command and `dist` as the output directory. Cli
 
 **Pratham Naresh Pawar**
 
-[GitHub](https://github.com/prathampawar99) · [LinkedIn](https://linkedin.com/in/prathampawar99)
+[GitHub](https://github.com/pawarpratham99) · [LinkedIn](https://linkedin.com/in/pawarpratham99)
