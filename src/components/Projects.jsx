@@ -15,11 +15,13 @@ export default function Projects() {
     <motion.div key={i} initial={{ opacity: 0, x: 30 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -30 }} transition={{ duration: 0.25 }}>
       <article className="card grid gap-8 md:grid-cols-2" >
         <div className="overflow-hidden rounded-xl border border-line bg-bg">
-          <div className="border-b border-line px-4 py-3 text-xs font-bold">{i === 0 ? 'BAYSIDE SPORTS' : 'PREVIEW'}</div>
-          <div className="grid h-52 place-items-center bg-gradient-to-br from-blue/20 to-cyan/10 p-6 text-center font-head text-xl font-bold">
-            {i === 0 ? 'PROFESSIONAL SPORTS EVENT MANAGEMENT' : 'Preview placeholder'}
-          </div>
-        </div>
+  <div className="border-b border-line px-4 py-3 text-xs font-bold uppercase">{p.title}</div>
+  {p.image ? (
+    <img src={p.image} alt={`${p.title} preview`} className="h-52 w-full object-cover object-top" />
+  ) : (
+    <div className="grid h-52 place-items-center text-sm text-muted">Preview placeholder</div>
+  )}
+</div>
         <div className="self-center">
           <h3 className="text-2xl font-bold">{p.title}</h3>
           <div className="my-3 flex flex-wrap gap-2">{p.tags.map(t => <span key={t} className="pill">{t}</span>)}</div>

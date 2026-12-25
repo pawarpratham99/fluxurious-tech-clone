@@ -10,15 +10,17 @@ export const navLinks = [
 export const teams = ['Startup Founders', 'Creative Agencies', 'App-first Brands', 'Solo Entrepreneurs', 'SaaS Builders', 'MVP-Stage Ventures']
 
 export const offerings = [
-  { title: 'Websites', icon: Globe },
-  { title: 'Mobile Apps', icon: Smartphone },
-  { title: 'Backend Systems', icon: Server },
+  { title: 'Websites', icon: Globe, image: '/images/websites.png' },
+  { title: 'Mobile Apps', icon: Smartphone, image: '/images/mobile-apps.png' },
+  { title: 'Backend Systems', icon: Server, image: '/images/backend.png' },
 ]
 
 export const projects = [
-  { title: 'Bayside Sports', tags: ['Web Development', 'Sports', 'E-commerce'], text: 'Modern sports equipment e-commerce platform with advanced features and seamless user experience' },
-  // Editable placeholders
-  ...[2, 3, 4, 5].map(n => ({ title: `Project ${n} (placeholder)`, tags: ['Edit tag'], text: 'Edit this description in src/data/content.js' })),
+  { title: 'Bayside Sports', tags: ['Web Development', 'Sports', 'E-commerce'], text: 'Modern sports equipment e-commerce platform with advanced features and seamless user experience',image:'/images/baysides-sports.png' },
+  { title: `Gym Website`, tags: ['Web Development','Fitness','Membership'], text: 'Comprehensive gym website with membership management and class booking system',image:'/images/gym.png' },
+  { title: `NetWealth India `, tags: ['Web Development', 'Finance', 'Investment'], text: 'Financial investment platform for wealth management and wealth planning',image:'/images/NetwealthIndia.png' },
+  { title: `Aarohan `, tags: ['Web Design,Education,UI/UX'], text: 'Education Platform with modern design and intuitive user interface',image:'/images/aarohan.png' },
+  { title: `Student Dashboard `, tags: ['Web Design ,Education,Dashboard'], text: 'Comprehensive student Dashboard with modern design and analytics' ,image:'/images/student-dashboard.png'}
 ]
 
 export const stack = [
@@ -33,9 +35,8 @@ export const stack = [
 export const roadmap = [
   { week: 'WEEK 1', title: 'STRATEGY & ARCHITECTURE', sub: 'Discovery, UX Mapping & System Design', body: 'We begin with an in-depth strategy sprint to align on business objectives, architect user journeys, and lock in milestone scopes. Wireframes and system specifications are developed in parallel, establishing a rock-solid technical foundation.' },
   { week: 'WEEK 2', title: 'UI & CORE ENGINE', sub: 'High-Fidelity Design & Backend Infrastructure', body: 'Crafting premium, interactive UI layouts with fluid design systems while our engineers build backend APIs and data models. Every pixel and endpoint is vetted for performance, scalability, and responsiveness.' },
-  // Editable placeholders
-  { week: 'WEEK 3', title: 'PLACEHOLDER TITLE', sub: 'Edit subtitle', body: 'Edit the Week 3 description.', draft: true },
-  { week: 'WEEK 4', title: 'PLACEHOLDER TITLE', sub: 'Edit subtitle', body: 'Edit the Week 4 description.', draft: true },
+  { week: 'WEEK 3', title: 'FULL INTEGRATION', sub: 'Feature Assembly, Interactive Flows & APIs', body: 'Transforming high-fidelity mockups into dynamic, fast-loading interfaces connected to live services.Continuous integration cycles with rigorous cross-browser and mobile device verification.'},
+  { week: 'WEEK 4', title: 'POLISH & DEPLOYMENT', sub: 'Testing, Optimization & Production Launch', body: 'End-to-end QA, Lighthouse speed optimization, SEO configuration, and security checks.Zero-downtime deployment to production, client handover, and post-launch performance monitoring.'},
 ]
 
 export const testimonials = [
